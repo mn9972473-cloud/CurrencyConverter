@@ -1,0 +1,12 @@
+C:\Users\HP\Desktop\CurrencyConverter\CurrencyConverter\bin\Debug\Data\2026-12-01.json
+C:\Users\HP\Desktop\CurrencyConverter\CurrencyConverter\bin\Debug\Data\2026-12-02.json
+C:\Users\HP\Desktop\CurrencyConverter\CurrencyConverter\bin\Debug\Data\2026-12-03.json
+C:\Users\HP\Desktop\CurrencyConverter\CurrencyConverter\bin\Debug\Data\2026-12-04.json
+C:\Users\HP\Desktop\CurrencyConverter\CurrencyConverter\bin\Debug\Data\2026-12-05.json
+C:\Users\HP\Desktop\CurrencyConverter\CurrencyConverter\bin\Debug\CurrencyConverter.exe.config
+C:\Users\HP\Desktop\CurrencyConverter\CurrencyConverter\bin\Debug\CurrencyConverter.exe
+C:\Users\HP\Desktop\CurrencyConverter\CurrencyConverter\bin\Debug\CurrencyConverter.pdb
+C:\Users\HP\Desktop\CurrencyConverter\CurrencyConverter\obj\Debug\CurrencyConverter.csproj.AssemblyReference.cache
+C:\Users\HP\Desktop\CurrencyConverter\CurrencyConverter\obj\Debug\CurrencyConverter.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\CurrencyConverter\CurrencyConverter\obj\Debug\CurrencyConverter.exe
+C:\Users\HP\Desktop\CurrencyConverter\CurrencyConverter\obj\Debug\CurrencyConverter.pdb
